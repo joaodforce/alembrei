@@ -1,0 +1,23 @@
+{
+  "new_reminder": "Novo lembrete",
+  "title_hint": "Do que devo te lembrar?",
+  "add_once": "Uma vez, em 2 minutos",
+  "add_daily": "Todo dia neste horário",
+  "critical": "Crítico: tocar como alarme",
+  "start_week_test": "Começar o teste de uma semana",
+  "week_test_title": "Teste de alerta",
+  "done": "Feito",
+  "snooze": "Adiar 10 min",
+  "remove": "Remover",
+  "upcoming": "Próximos alertas",
+  "nothing_upcoming": "Nada agendado.",
+  "report": "Resultados do teste",
+  "delivered": "Entregues",
+  "missing": "Não vistos",
+  "worst_delay": "Maior atraso (segundos)",
+  "alerts_ready": "Os alertas estão prontos.",
+  "alerts_blocked": "Os alertas não podem tocar na hora. Permita notificações e alarmes.",
+  "allow": "Permitir",
+  "channel_normal": "Lembretes",
+  "channel_critical": "Lembretes críticos"
+}

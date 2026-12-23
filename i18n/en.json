@@ -1,0 +1,23 @@
+{
+  "new_reminder": "New reminder",
+  "title_hint": "What should I remind you about?",
+  "add_once": "Once, in 2 minutes",
+  "add_daily": "Every day at this time",
+  "critical": "Critical: ring like an alarm",
+  "start_week_test": "Start the week-long test",
+  "week_test_title": "Alert test",
+  "done": "Done",
+  "snooze": "Snooze 10 min",
+  "remove": "Remove",
+  "upcoming": "Upcoming alerts",
+  "nothing_upcoming": "Nothing scheduled.",
+  "report": "Test results",
+  "delivered": "Delivered",
+  "missing": "Not seen",
+  "worst_delay": "Longest delay (seconds)",
+  "alerts_ready": "Alerts are ready.",
+  "alerts_blocked": "Alerts can't ring on time. Allow notifications and alarms.",
+  "allow": "Allow",
+  "channel_normal": "Reminders",
+  "channel_critical": "Critical reminders"
+}

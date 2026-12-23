@@ -1,0 +1,9 @@
+target/
+.gradle/
+build/
+*.xcodeproj
+*.xcframework
+DerivedData/
+local.properties
+ios/Generated/
+.DS_Store

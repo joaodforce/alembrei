@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = ["core", "bindgen"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MPL-2.0"
+repository = "https://github.com/joaodforce/alembrei"
+
+[workspace.dependencies]
+uniffi = "=0.33.0"
+
+[profile.release]
+codegen-units = 1
+lto = true
+strip = true

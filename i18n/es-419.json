@@ -1,0 +1,23 @@
+{
+  "new_reminder": "Nuevo recordatorio",
+  "title_hint": "¿Qué quieres que te recuerde?",
+  "add_once": "Una vez, en 2 minutos",
+  "add_daily": "Todos los días a esta hora",
+  "critical": "Crítico: sonar como alarma",
+  "start_week_test": "Empezar la prueba de una semana",
+  "week_test_title": "Prueba de alerta",
+  "done": "Hecho",
+  "snooze": "Posponer 10 min",
+  "remove": "Quitar",
+  "upcoming": "Próximas alertas",
+  "nothing_upcoming": "Nada programado.",
+  "report": "Resultados de la prueba",
+  "delivered": "Entregadas",
+  "missing": "No vistas",
+  "worst_delay": "Mayor retraso (segundos)",
+  "alerts_ready": "Las alertas están listas.",
+  "alerts_blocked": "Las alertas no pueden sonar a tiempo. Permite las notificaciones y las alarmas.",
+  "allow": "Permitir",
+  "channel_normal": "Recordatorios",
+  "channel_critical": "Recordatorios críticos"
+}
