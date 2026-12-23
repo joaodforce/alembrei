@@ -1,0 +1,4 @@
+[bindings.kotlin]
+android = true
+# Android 8 has no reachabilityFence, so the generated code must not call it.
+java_8_compatible = true
